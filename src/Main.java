@@ -1,7 +1,5 @@
-package main;
-
 import models.*;
-import boxes.ParcelBox;
+import models.ParcelBox;
 import tracking.Trackable;
 
 import java.util.ArrayList;

@@ -1,6 +1,5 @@
-package boxes;
+package models;
 
-import models.Parcel;
 import java.util.ArrayList;
 import java.util.List;
 

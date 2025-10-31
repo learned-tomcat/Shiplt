@@ -1,7 +1,5 @@
-package tests;
-
 import models.*;
-import boxes.ParcelBox;
+import models.ParcelBox;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
